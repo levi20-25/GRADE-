@@ -1,1 +1,1 @@
-# GRADE-
+This project is a school assignment designed to demonstrate basic programming concepts such as user input, calculations, and logic building. The application allows users to enter different scores and automatically calculates the final grade
